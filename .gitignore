@@ -1,0 +1,22 @@
+# Виртуальное окружение
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Pytest
+.pytest_cache/
+
+# Логи
+*.log
+geckodriver.log
+
+# IDE
+.idea/
+.vscode/
+
+allure-results/
+allure_results/
